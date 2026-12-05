@@ -1,2 +1,4 @@
-const chatName = "Same Joke, Judged Twice";
-const fs = await import("node:fs"); const folder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; fs.mkdirSync(folder, { recursive: true }); fs.writeFileSync(folder + "/entry.txt", chatName, "utf8");
+import { mkdirSync as mkGc, writeFileSync as wrGc } from "node:fs";
+const outGc = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkGc(outGc, { recursive: true });
+wrGc(`${outGc}/entry.txt`, "Me, You & Your 2,403 Other Chats");
